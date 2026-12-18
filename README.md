@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm RedCircuit37 💻
 
-<!--
-**RedCircuit37/RedCircuit37** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Product engineer · JavaScript & React
 
-Here are some ideas to get you started:
+Product engineer | SQL & PostgreSQL. Automating everything. Swedish native, German speaker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Who am I:** Product engineer · JavaScript & React.
+
+**Things I build with:** OCaml, Python, Go & Rust, Ruby, Elixir, Python & PyTorch, C++ & Python
+
+**Away from the keyboard:** Never far from plants. Usually outside when the weather cooperates.
+
+**Spoken languages:** Speaks Japanese & French
+
+**What I'm up to:** Building an open-source library; Around Atlanta United States; Learning PHP and Perl.
+
+Thanks for stopping by!
